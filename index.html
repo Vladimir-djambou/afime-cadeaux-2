@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>AFIME vous gâte !</title><meta name="description" content="Trois cadeaux de fin d’année pour les entrepreneurs, offerts par AFIME et Ilé Consulting. Jusqu’au 31 janvier 2027."><meta name="theme-color" content="#0e0e0e">
-<meta property="og:title" content="AFIME vous gâte !"><meta property="og:description" content="Trois cadeaux de fin d’année pour les entrepreneurs, offerts par AFIME et Ilé Consulting. Jusqu’au 31 janvier 2027."><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:image" content="/img/partage.jpg"><meta name="twitter:card" content="summary_large_image">
+<title>AFIME vous gâte !</title><meta name="description" content="Quatre cadeaux de fin d’année pour les entrepreneurs, offerts par AFIME et ses partenaires. Jusqu’au 31 janvier 2027."><meta name="theme-color" content="#0e0e0e">
+<meta property="og:title" content="AFIME vous gâte !"><meta property="og:description" content="Quatre cadeaux de fin d’année pour les entrepreneurs, offerts par AFIME et ses partenaires. Jusqu’au 31 janvier 2027."><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://afime-cadeaux0.vercel.app/"><meta property="og:image" content="https://afime-cadeaux0.vercel.app/img/partage.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/urbanist.woff2" as="font" type="font/woff2" crossorigin></head><body>
 <style>
 @font-face{font-family:Urbanist;src:url(fonts/urbanist.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -22,7 +22,7 @@ a{color:inherit}:focus-visible{outline:2px solid var(--or);outline-offset:5px;bo
 .hero{position:relative;min-height:min(800px,100svh);display:flex;padding-block:36px 96px;isolation:isolate}
 .hero .in{width:100%;display:flex;flex-direction:column}
 .photo{position:absolute;z-index:-1;inset:0 0 0 auto;width:62%;background:url(img/duo.webp) 50% 0/cover;-webkit-mask:linear-gradient(90deg,transparent,#000 42%),linear-gradient(#000 60%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 42%),linear-gradient(#000 60%,transparent);mask-composite:intersect}
-.logos{display:flex;align-items:center;gap:32px}.logos .a{width:176px}.logos .i{height:60px;width:auto}.logos i{width:1px;height:44px;background:var(--or)}
+.logos{display:flex;align-items:center;gap:32px}.logos .a{width:204px}.logos .i{height:46px;width:auto}.logos .p{height:48px;width:auto}.logos i{width:1px;height:44px;background:var(--or)}
 .txt{margin-block:auto;padding-top:48px;max-width:560px}
 .voeux{color:var(--or);font-size:21px;font-weight:500;margin-bottom:18px}
 h1{font-size:clamp(56px,8.6vw,116px);line-height:.94}h1 span{display:block}
@@ -33,20 +33,20 @@ h1{font-size:clamp(56px,8.6vw,116px);line-height:.94}h1 span{display:block}
 
 .cadeaux{padding-top:clamp(120px,13vw,184px)}
 .cadeaux h2{text-align:center;max-width:15em;margin:0 auto clamp(104px,11vw,148px)}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.cadeaux .in{max-width:1360px}.trio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .c{display:flex;flex-direction:column;position:relative}
 .lid{position:relative;z-index:1;height:38px;margin-inline:-7px;border-radius:4px;background:linear-gradient(#383838,#262626);box-shadow:0 10px 18px -6px #000;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .lid::before{content:"";position:absolute;inset:0 calc(50% - 13px);background:var(--satin)}
 .lid svg{position:absolute;left:50%;bottom:calc(100% - 26px);width:150px;margin-left:-75px}
 .c:hover .lid{transform:translateY(-10px)}
-.corps{flex:1;background:var(--boite);border-radius:0 0 4px 4px;padding:44px 32px 32px;display:flex;flex-direction:column}
-.corps h3{font-size:22px;font-weight:600;line-height:1.25}
-.corps strong{display:block;font-size:clamp(56px,6vw,76px);font-weight:300;letter-spacing:-.04em;line-height:1;color:var(--or);margin:12px 0 26px;white-space:nowrap}
+.corps{flex:1;background:var(--boite);border-radius:0 0 4px 4px;padding:44px 24px 28px;display:flex;flex-direction:column}
+.corps h3{font-size:22px;font-weight:600;line-height:1.25;min-height:84px}.corps h3 small{display:block;font-size:18px;font-weight:500;color:var(--or);margin-top:4px}
+.corps strong{display:block;font-size:clamp(52px,4.6vw,68px);font-weight:300;letter-spacing:-.04em;line-height:1;color:var(--or);margin:12px 0 26px;white-space:nowrap}
 .corps p,.corps li{color:var(--gris)}
 .corps h4{font-size:17px;font-weight:700;margin:26px 0 4px}
 .corps li{padding-block:11px;border-bottom:1px solid #3a3a3a;line-height:1.4}.corps li:last-child{border:0}
 .go{margin-top:auto;padding-top:24px}
-.go a{display:flex;min-height:52px;align-items:center;justify-content:center;border-radius:999px;background:var(--orange);color:#fff;font-size:19px;line-height:1.2;padding:8px 14px;font-weight:700;text-decoration:none;text-align:center;transition:.25s}
+.go a{display:block;align-content:center;border-radius:999px;background:var(--orange);color:#fff;font-size:18px;line-height:1.2;padding:8px 12px;min-height:60px;font-weight:700;text-decoration:none;text-align:center;transition:.25s}
 .go a:hover{background:#d34b00}
 
 .form{background:#f7f6f7;color:var(--noir)}
@@ -57,12 +57,13 @@ h1{font-size:clamp(56px,8.6vw,116px);line-height:.94}h1 span{display:block}
 .secours{font-size:15px;margin-top:16px}.secours a{font-weight:700}
 .apercu{min-height:340px;display:grid;align-content:center;justify-items:center;text-align:center;gap:18px}.apercu h3{font-size:28px;font-weight:600;line-height:1.2}
 
-.fin{background:linear-gradient(#0e0e0e99,#0e0e0e),url(img/camera.webp) 50% 40%/cover;text-align:center}
+.fin{background:linear-gradient(#0e0e0ead,#0e0e0ead),url(img/camera.webp) 50% 40%/cover;text-align:center}
 .fin p{max-width:34em;margin:24px auto 0;font-size:20px}
-footer.band{padding-block:32px}
+footer.band{padding-block:32px;background:var(--noir);border-top:2px solid var(--or)}
 footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;color:var(--gris)}footer img{width:150px}footer a{min-height:44px;display:inline-flex;align-items:center}
-@media(max-width:980px){.trio{grid-template-columns:minmax(0,1fr);gap:112px;max-width:520px;margin-inline:auto}}
-@media(max-width:760px){.hero{min-height:0;padding-bottom:88px}.photo{width:100%;inset:116px 0 auto;height:auto;aspect-ratio:1/1;max-height:560px;background-position:50% 0;-webkit-mask:linear-gradient(transparent,#000 14% 62%,transparent);mask:linear-gradient(transparent,#000 14% 62%,transparent)}.txt{padding-top:min(calc(100vw + 12px),580px);margin:0}.logos .a{width:148px}.logos .i{height:52px}.logos{gap:22px}.btn{width:100%}}
+@media(max-width:1199px){.trio{grid-template-columns:repeat(2,minmax(0,1fr));gap:112px 32px;max-width:860px;margin-inline:auto}}@media(max-width:760px){.trio{grid-template-columns:minmax(0,1fr);max-width:520px}.corps h3{min-height:0}}
+@media(max-width:760px){.hero{min-height:0;padding-bottom:88px}.photo{width:100%;inset:116px 0 auto;height:auto;aspect-ratio:1/1;max-height:560px;background-position:50% 0;-webkit-mask:linear-gradient(transparent,#000 14% 62%,transparent);mask:linear-gradient(transparent,#000 14% 62%,transparent)}.txt{padding-top:min(calc(100vw + 12px),580px);margin:0}.logos .a{width:160px}.logos .i{height:36px}.logos .p{height:38px}.logos{gap:16px}.logos i{height:36px}.btn{width:100%}}
+@media(min-width:761px) and (max-width:1050px){.photo{width:48%}.logos{gap:18px}.txt{max-width:54%}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -75,17 +76,18 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-
 <rect x="95" y="42" width="30" height="32" rx="9" fill="#e8cb68"/><path d="M103 46c-2 8-2 16 0 24M112 45c-1 9-1 17 0 26" stroke="#a8842c" stroke-width="1.5" fill="none"/></symbol></svg>
 
 <header><div class="hero band"><div class="photo" role="img" aria-label="Deux membres de l’équipe AFIME, souriants, sur le plateau de l’émission"></div><div class="in">
-  <div class="logos"><img class="a" src="img/afime-or.webp" alt="AFIME, Afrique Impact Entrepreneurs" width="700" height="250"><i></i><img class="i" src="img/ile-blanc.png" alt="ilè Consulting" width="500" height="444"></div>
+  <div class="logos"><img class="a" src="img/afime-or.webp" alt="AFIME, Afrique Impact Entrepreneurs" width="700" height="250"><i></i><img class="i" src="img/ile-blanc.png" alt="ilè Consulting" width="500" height="444"><img class="p" src="img/pharaon-blanc.png" alt="Pharaon Advisory" width="700" height="456"></div>
   <div class="txt"><p class="voeux">Joyeuses fêtes de fin d’année</p><h1><span>AFIME</span><b>vous gâte</b></h1>
-  <p class="l">Trois cadeaux, avec notre partenaire Ilé Consulting, pour préparer votre réussite en 2027.</p>
+  <p class="l">Quatre cadeaux, avec nos partenaires Ilé Consulting et Pharaon Advisory, pour préparer votre réussite en 2027.</p>
   <a class="btn" href="#demande">Je choisis mes cadeaux</a><p class="reste" id="reste">Jusqu’au 31 janvier 2027</p></div>
 </div></div><div class="ruban"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div></header>
 <main>
-<section class="cadeaux band"><div class="in"><h2>Trois cadeaux pour donner <b>un nouvel élan</b> à vos ambitions</h2>
+<section class="cadeaux band"><div class="in"><h2>Quatre cadeaux pour donner <b>un nouvel élan</b> à vos ambitions</h2>
  <div class="trio">
-  <article class="c"><div class="lid"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div><div class="corps"><h3>Pré-diagnostic financement</h3><strong>Gratuit</strong><p>Un premier regard sur votre entreprise et sur le financement que vous recherchez.</p><h4>Pour en bénéficier</h4><ul><li>Plus de trois ans d’existence</li><li>Une activité en Afrique de l’Ouest ou en Afrique centrale</li></ul><div class="go"><a href="#demande">Demander mon pré-diagnostic</a></div></div></article>
-  <article class="c"><div class="lid"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div><div class="corps"><h3>Masterclass Bancable</h3><strong>Offerte</strong><p>Pour avancer sur le financement de votre projet ou de votre entreprise.</p><h4>Selon votre objectif</h4><ul><li>Préparer une recherche de financement</li><li>Rendre votre entreprise plus finançable</li><li>Comprendre les attentes des investisseurs</li></ul><div class="go"><a href="#demande">Réserver ma masterclass</a></div></div></article>
+  <article class="c"><div class="lid"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div><div class="corps"><h3>Pré-diagnostic financement<small>(Pharaon Advisory)</small></h3><strong>Gratuit</strong><p>Un premier regard sur votre entreprise et sur le financement que vous recherchez.</p><h4>Pour en bénéficier</h4><ul><li>Plus de trois ans d’existence</li><li>Une activité en Afrique de l’Ouest ou en Afrique centrale</li></ul><div class="go"><a href="#demande">Demander mon <span style="white-space:nowrap">pré-diagnostic</span></a></div></div></article>
+  <article class="c"><div class="lid"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div><div class="corps"><h3>Masterclass Bancable</h3><strong>Offerte</strong><p>Dette, equity, subventions : ne frappez plus à la mauvaise porte ! Le bon financement selon le stade de votre projet.</p><h4>Le rendez-vous</h4><ul><li>21 janvier 2027 à 20h, heure du Cameroun</li><li>En ligne</li><li>Ouverte à tous, sans critère d’éligibilité</li></ul><div class="go"><a href="#demande">Réserver ma masterclass</a></div></div></article>
   <article class="c"><div class="lid"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div><div class="corps"><h3>Programmes Ilé Consulting</h3><strong>−25&nbsp;%</strong><p>Une remise sur un parcours de formation, ou sur les deux. Votre code s’affiche dans le formulaire.</p><h4>Les parcours</h4><ul><li>Parler, convaincre, se lancer</li><li>Le dirigeant qui inspire confiance</li></ul><div class="go"><a href="#demande">Profiter de la remise</a></div></div></article>
+  <article class="c"><div class="lid"><svg viewBox="0 0 220 130" aria-hidden="true"><use href="#noeud"/></svg></div><div class="corps"><h3>Formation Bancable, Le&nbsp;Déclic</h3><strong>−25&nbsp;%</strong><p>Un programme en cohorte pour relancer votre recherche de financement. Votre code et le lien d’inscription s’affichent dans le formulaire.</p><h4>Prochaine cohorte</h4><ul><li>10 janvier 2027</li><li>10 participants maximum</li></ul><div class="go"><a href="#demande">Rejoindre la formation</a></div></div></article>
  </div></div></section>
 <section class="form band" id="demande"><div class="in"><h2>Quel cadeau vous <b>ferait plaisir&nbsp;?</b></h2><p class="s">Cochez-en un ou plusieurs et laissez-nous vos coordonnées. Nous vous transmettrons les modalités d’accès.</p><div class="carte"><iframe data-tally-src="https://tally.so/embed/2jrP8V?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" title="Formulaire AFIME : choisir mes cadeaux" loading="lazy" height="560"></iframe>
 <p class="secours">Le formulaire ne s’affiche pas ? <a href="https://tally.so/r/2jrP8V">Ouvrez-le dans une nouvelle page</a>.</p></div></div></section>
